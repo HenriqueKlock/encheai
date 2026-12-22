@@ -1,6 +1,6 @@
 Cadastro de revendedores…
   colunas do cadastro: {'cnpj': 'CNPJ', 'razao': 'RAZAOSOCIAL', 'fantasia': None, 'bandeira': 'BANDEIRA', 'end': 'ENDERECO', 'num': None, 'bairro': 'BAIRRO', 'cep': 'CEP', 'mun': 'MUNICIPIO', 'uf': 'UF', 'comp': 'COMPLEMENTO'}
-  2089 postos em SC
+  2092 postos em SC
 Levantamento de preços…
   semanas: ['2026-10-04→2026-10-10', '2026-09-27→2026-10-03', '2026-09-20→2026-09-26', '2026-09-13→2026-09-19', '2026-09-06→2026-09-12', '2026-08-30→2026-09-05']
   2026-10-04: 647 preços em 174 postos
@@ -11,9 +11,9 @@ Levantamento de preços…
   2026-08-30: 646 preços em 172 postos
 Fiscalização…
   HEAD falhou: HTTP Error 403: Forbidden
-  baixado 15 MB em 24s
-  fiscalização: 247448 linhas lidas, 3168 da(s) UF(s) desde 2021-12-20, 1086 CNPJs
-  gravado estado/fisc-SC.json (198 KB)
+  baixado 15 MB em 20s
+  fiscalização: 250911 linhas lidas, 3245 da(s) UF(s) desde 2021-12-23, 1095 CNPJs
+  gravado estado/fisc-SC.json (200 KB)
 Coordenadas…
   5 postos sem coordenada (limite desta rodada: 3000 consultas)
   gravado estado/geocache.json (259 KB)
@@ -22,6 +22,6 @@ OpenStreetMap…
   falhou (HTTP Error 502: Bad Gateway); tentando de novo em 10s
    overpass falhou: https://overpass-api.de/api/interpreter não consegui baixar https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A240%5D%3Barea%5B%22ISO3166-2%22%3D%22BR-SC%22%5D%5B%22admin_level%22%3D%224%22%5D-%3E.a%3Bnwr%5B%22amenity%22%3D%22fuel%22%5D%28area.a%29%3Bout+center+tags%3B: HTTP Error 502: Bad Gateway
    overpass falhou: https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)
-  1584 postos no OpenStreetMap; 513 ligados a postos da ANP
-  gravado estado/postos-SC.json (495 KB)
-Resumo: {"cadastro": 2098, "com_local": 1867, "sem_local": 231, "com_preco": 217}
+  1584 postos no OpenStreetMap; 512 ligados a postos da ANP
+  gravado estado/postos-SC.json (498 KB)
+Resumo: {"cadastro": 2101, "com_local": 1869, "sem_local": 232, "com_preco": 217}
